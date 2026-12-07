@@ -1,0 +1,26 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "l200240211-Rofid", email = "l200240211@student.ums.ac.id" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dj-database-url>=3.1.2",
+    "django>=6.0,<7.0",
+    "django-cors-headers>=4.9.0",
+    "djangorestframework>=3.17",
+    "drf-spectacular>=0.30.0",
+    "pillow>=13.0.0",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
